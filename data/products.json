@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "category": "rings",
+    "name": "Classic Solitaire Ring",
+    "price": 75000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+1",
+    "description": "An elegant Classic Solitaire Ring."
+  },
+  {
+    "id": 2,
+    "category": "rings",
+    "name": "Emerald Halo Ring",
+    "price": 125000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+2",
+    "description": "An elegant Emerald Halo Ring."
+  },
+  {
+    "id": 3,
+    "category": "rings",
+    "name": "Vintage Gold Band",
+    "price": 45000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+3",
+    "description": "An elegant Vintage Gold Band."
+  },
+  {
+    "id": 4,
+    "category": "rings",
+    "name": "Modern Platinum Band",
+    "price": 60000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+4",
+    "description": "An elegant Modern Platinum Band."
+  },
+  {
+    "id": 5,
+    "category": "rings",
+    "name": "Sapphire Cluster Ring",
+    "price": 98000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+5",
+    "description": "An elegant Sapphire Cluster Ring."
+  },
+  {
+    "id": 6,
+    "category": "rings",
+    "name": "Minimalist Rose Gold Ring",
+    "price": 32000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Ring+6",
+    "description": "An elegant Minimalist Rose Gold Ring."
+  },
+  {
+    "id": 7,
+    "category": "earrings",
+    "name": "Diamond Stud Earrings",
+    "price": 55000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Earring+1",
+    "description": "An elegant Diamond Stud Earrings."
+  },
+  {
+    "id": 8,
+    "category": "earrings",
+    "name": "Gold Jhumka Earrings",
+    "price": 85000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Earring+2",
+    "description": "An elegant Gold Jhumka Earrings."
+  },
+  {
+    "id": 9,
+    "category": "earrings",
+    "name": "Pearl Drop Earrings",
+    "price": 35000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Earring+3",
+    "description": "An elegant Pearl Drop Earrings."
+  },
+  {
+    "id": 10,
+    "category": "earrings",
+    "name": "Ruby Chandelier Earrings",
+    "price": 115000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Earring+4",
+    "description": "An elegant Ruby Chandelier Earrings."
+  },
+  {
+    "id": 11,
+    "category": "earrings",
+    "name": "Silver Hoop Earrings",
+    "price": 22000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Earring+5",
+    "description": "An elegant Silver Hoop Earrings."
+  },
+  {
+    "id": 12,
+    "category": "necklaces",
+    "name": "Simple Gold Chain",
+    "price": 95000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Necklace+1",
+    "description": "An elegant Simple Gold Chain."
+  },
+  {
+    "id": 13,
+    "category": "necklaces",
+    "name": "Diamond Pendant Necklace",
+    "price": 150000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Necklace+2",
+    "description": "An elegant Diamond Pendant Necklace."
+  },
+  {
+    "id": 14,
+    "category": "necklaces",
+    "name": "Layered Pearl Necklace",
+    "price": 78000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Necklace+3",
+    "description": "An elegant Layered Pearl Necklace."
+  },
+  {
+    "id": 15,
+    "category": "necklaces",
+    "name": "Kundan Bridal Set",
+    "price": 250000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Necklace+4",
+    "description": "An elegant Kundan Bridal Set."
+  },
+  {
+    "id": 16,
+    "category": "pendants",
+    "name": "Initial \"S\" Pendant",
+    "price": 15000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Pendant+1",
+    "description": "An elegant Initial \"S\" Pendant."
+  },
+  {
+    "id": 17,
+    "category": "pendants",
+    "name": "Ganesha Gold Pendant",
+    "price": 28000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Pendant+2",
+    "description": "An elegant Ganesha Gold Pendant."
+  },
+  {
+    "id": 18,
+    "category": "bangles",
+    "name": "Classic Gold Bangle Set",
+    "price": 180000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Bangle+1",
+    "description": "An elegant Classic Gold Bangle Set."
+  },
+  {
+    "id": 19,
+    "category": "bangles",
+    "name": "Diamond Tennis Bracelet",
+    "price": 220000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Bangle+2",
+    "description": "An elegant Diamond Tennis Bracelet."
+  },
+  {
+    "id": 20,
+    "category": "chains",
+    "name": "Thin Platinum Chain",
+    "price": 40000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Chain+1",
+    "description": "An elegant Thin Platinum Chain."
+  },
+  {
+    "id": 21,
+    "category": "chains",
+    "name": "Heavy Gold Rope Chain",
+    "price": 110000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Chain+2",
+    "description": "An elegant Heavy Gold Rope Chain."
+  },
+  {
+    "id": 22,
+    "category": "gold",
+    "name": "22k Gold Chain",
+    "price": 95000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Gold+Chain",
+    "description": "An elegant 22k Gold Chain."
+  },
+  {
+    "id": 23,
+    "category": "gold",
+    "name": "Traditional Gold Bangle",
+    "price": 150000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Gold+Bangle",
+    "description": "An elegant Traditional Gold Bangle."
+  },
+  {
+    "id": 24,
+    "category": "gold",
+    "name": "Antique Gold Necklace",
+    "price": 210000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Gold+Necklace",
+    "description": "An elegant Antique Gold Necklace."
+  },
+  {
+    "id": 25,
+    "category": "gold",
+    "name": "Lightweight Gold Ring",
+    "price": 25000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Gold+Ring",
+    "description": "An elegant Lightweight Gold Ring."
+  },
+  {
+    "id": 26,
+    "category": "gold",
+    "name": "Temple Jewellery Earrings",
+    "price": 90000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Gold+Earrings",
+    "description": "An elegant Temple Jewellery Earrings."
+  },
+  {
+    "id": 27,
+    "category": "diamond",
+    "name": "Diamond Stud Earrings",
+    "price": 55000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Diamond+Studs",
+    "description": "An elegant Diamond Stud Earrings."
+  },
+  {
+    "id": 28,
+    "category": "diamond",
+    "name": "Solitaire Diamond Pendant",
+    "price": 110000,
+    "image": "https://placehold.co/400x400/F7F7F7/2D2D2D?text=Diamond+Pendant",
+    "description": "An elegant Solitaire Diamond Pendant."
+  }
+]

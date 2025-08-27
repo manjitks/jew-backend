@@ -1,0 +1,34 @@
+[
+  {
+    "id": "light",
+    "name": "Light",
+    "colors": {
+      "background": "#ffffff",
+      "gold": "#c5b358"
+    }
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "colors": {
+      "background": "#FFFDF5",
+      "gold": "#D4AF37"
+    }
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "colors": {
+      "background": "#F4F8FA",
+      "gold": "#B9F2FF"
+    }
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "colors": {
+      "background": "#F5F5F5",
+      "gold": "#778899"
+    }
+  }
+]
